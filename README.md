@@ -52,5 +52,25 @@ The system combines Logistic Regression and Cosine Similarity to generate career
 ## Project Purpose
 To help students and job seekers discover suitable career opportunities and identify the skills needed to achieve their career goals.
 
+## Application Screenshots
+
+### Login
+![Login](screenshots/login.png)
+
+### Sign Up
+![Sign Up](screenshots/signup.png)
+
+### Skill Assessment
+![Skill Assessment](screenshots/skill-assessment.png)
+
+### Career Recommendations
+![Career Recommendations](screenshots/career-recommendations.png)
+
+### Career Comparison
+![Career Comparison](screenshots/career-comparison.png)
+
+### User Profile
+![User Profile](screenshots/user-profile.png)
+
 ## Author
 Amena Fatima
